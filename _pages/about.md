@@ -7,13 +7,13 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am the deputy head of the software engineering department at the School of Software and Electrical Engineering at [The Azrieli College of Engineering](https://www.jce.ac.il/). My research lab studies computational biology. Our research covers 
+I am the Programming Courses Lead (Non-CS Departments) at the School of Software and Electrical Engineering at [The Azrieli College of Engineering](https://www.jce.ac.il/). My research lab studies computational biology. Our research covers 
 a wide range of topics, including biofilm research and personalized medicine in cancer research. Our goal is to develop user-friendly open-source tools that will be accessible to other bioinformaticians and biology researchers. 
 
 
 News
 ====
-
+*  Nov 2026, our [paper](https://www.nature.com/articles/s41598-026-78924-1) was published in _Scientific Reports_
 *  May 2026, our [paper](https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag477/8677910) was published in _Nucleic Acids Research_ (Web Server Issue)
 *  Mar 2026, our [paper](https://www.mdpi.com/1422-0067/27/6/2782) was published in _International Journal of Molecular Sciences_
 *  Dec 2024: Our grant proposal was accepted - MOST ("A Learning-Based Tool for Treatment Decision and Prognosis of Success Rates in Hospitalized Severe Inflammatory Bowel Disease (IBD) Patients")
